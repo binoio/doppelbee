@@ -17,7 +17,7 @@
 #        build/DerivedData/SourcePackages/artifacts/sparkle/Sparkle/bin/generate_keys
 #      then paste the printed public key into DoppelBee/Resources/Info.plist.
 #   2. Notary credentials (profile name must match NOTARY_PROFILE below):
-#        zsh ~/Documents/keys/restore.sh
+#        zsh ~/Documents/keys/restore.zsh
 #      (installs the App Store Connect .p8 and creates doppelbee-notary)
 #   3. gh auth login, with push access to the repo.
 #   4. GitHub Pages enabled on the repo:
