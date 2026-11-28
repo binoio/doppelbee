@@ -130,7 +130,7 @@ Apple ID and app-specific password. `restore.sh` there installs the `.p8` and
 creates the profile:
 
 ```zsh
-zsh ~/Documents/keys/restore.sh
+zsh ~/Documents/keys/restore.zsh
 xcrun notarytool history --keychain-profile doppelbee-notary   # must succeed
 ```
 
